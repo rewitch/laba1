@@ -14,6 +14,7 @@
         <input type="text" id="name" name="name" required>
         <button type="submit">Надіслати</button>
     </form>
-    
+    <label for="email">Email:</label>
+<input type="email" id="email" name="email">
 </body>
 </html>
